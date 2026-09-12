@@ -64,7 +64,7 @@ Verification that an artifact/pack is unmodified and complete (e.g., hash/signat
 The truth compilation subsystem and the normative source for Kristal artifact contracts (schemas/canonicalization/signing rules).
 
 ## Konnaxion
-The distribution/runtime platform that fetches/caches packs, verifies them fail-closed, activates atomically, and supports deterministic rollback.
+A kOA ecosystem platform with distribution/runtime responsibilities and Konnaxion/eThikos civic deliberation/decision surfaces. It can hand Konnaxion-owned decisions directly to Orgo and also owns Konnaxion-side mutations requested through the Orgo provider bridge.
 
 ## Last-known-good (LKG)
 A known safe pack/version that can be selected deterministically as a rollback target.
@@ -79,7 +79,7 @@ The runtime environment that serves queries and execution over the currently act
 A named component with a clear responsibility and defined artifact boundaries.
 
 ## Orgo
-The control plane: orchestrates stage ordering, enforces gates, records operational evidence, and drives releases.
+The workflow/control plane: orchestrates stage ordering, enforces gates, records operational evidence, drives releases, and turns governed decision handoffs into Signal/Case/Task state. It does not become the owner of an originating Konnaxion/eThikos decision.
 
 ## Pack / Runtime Pack
 A portable, offline-capable bundle of compiled knowledge and required runtime metadata used by runtime systems.
@@ -128,3 +128,24 @@ Deterministic acceptance/rejection of resolved claims against rules and constrai
 
 ## Verification
 Runtime-side checks (integrity/compatibility/policy) that must pass before activation is allowed.
+
+## IntegrationOperation
+An Orgo-owned durable record representing a requested external effect, including provider, operation, idempotency identity, correlation, status, receipt/error, and timestamps. It is separate from Case/Task state.
+
+## OutboxMessage
+A durable delivery record written in the same transaction as the business mutation that authorizes an external effect. A worker later delivers it to the provider; retries/redrive do not recreate the originating business mutation.
+
+## Receipt
+The provider response/state used to advance or close an IntegrationOperation. In asynchronous contracts, `accepted` is non-terminal and a later final receipt records `succeeded` or `failed`.
+
+## Redrive
+An operator/API action that requeues an existing failed/dead delivery after the provider or configuration has been repaired. Redrive preserves the original business idempotency identity and must not create duplicate effects.
+
+## World / Release (Konnaxion)
+The Konnaxion context that selects the isolated world configuration and the release whose provider-owned storage/services are active for that world.
+## eThikos
+The Konnaxion deliberation/decision domain used here as the authoritative source of civic decisions handed directly to Orgo.
+
+## UCKK
+An optional publication/diffusion or learning/institutional surface in the current Konnaxion↔Orgo integration. It is not required as an authority relay between Konnaxion/eThikos and Orgo.
+

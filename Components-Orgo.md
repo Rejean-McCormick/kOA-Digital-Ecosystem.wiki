@@ -117,4 +117,28 @@ Recommended traces: correlate build IDs across stage jobs and downstream distrib
 ## Related pages
 
 * Pipeline operations (Orgo): `Operations-Builds` / `Operations` 
-* Orgo-native artifacts: Build Record / Release Record / Case / Task 
+* Orgo-native artifacts: Build Record / Release Record / Case / Task
+
+## Direct decision intake from Konnaxion/eThikos
+
+Orgo may receive an authoritative decision directly from Konnaxion/eThikos through its governed Signal ingestion boundary. Orgo then owns orchestration, workflow version selection, Case/Task state, and downstream operational evidence; it does not become the owner of the originating civic decision.
+
+UCKK is not required as an intermediary for this handoff. The direct inbound path is the target architecture and remains to be runtime-validated after the A014 authority correction.
+
+## Durable external effects and provider operations
+
+Orgo external effects are modeled explicitly rather than hidden inside Case/Task mutation.
+
+For a provider-backed action, Orgo records an **IntegrationOperation** and a same-transaction **OutboxMessage**. The worker performs delivery after commit. Provider state therefore remains separately auditable from the underlying Case/Task state.
+
+Key rules:
+
+- external publication status is not the same thing as `Case.status`;
+- retry must not recreate the originating business mutation;
+- provider requests carry stable idempotency and correlation identifiers;
+- a provider response of `accepted` is non-terminal unless the contract explicitly defines it as final;
+- terminal success requires a final `succeeded` receipt/state;
+- exhausted delivery retries become operator-visible failed/dead work that is recovered by the canonical redrive path;
+- Orgo must never mutate another product's database directly.
+
+For the Konnaxion provider contract and redrive semantics, see [Integration — Orgo ↔ Konnaxion](Integration-Orgo-Konnaxion).

@@ -2,7 +2,7 @@
 
 **kOA Digital Ecosystem Wiki**
 
-- [Home](Home) · [Lifecycle](Lifecycle) · [Components](Components) · [Artifacts](Artifacts) · [Operations](Operations) · [Integration](Integration) · [Glossary](Glossary) · [FAQ](FAQ)
+- [Home](Home) · [Status](Status) · [Lifecycle](Lifecycle) · [Components](Components) · [Artifacts](Artifacts) · [Operations](Operations) · [Integration](Integration) · [Glossary](Glossary) · [FAQ](FAQ)
 
 **Normative boundary**
 - Kristal v4 is the source of truth for Kristal artifact contracts (Exchange, Runtime Pack, Validation Report, etc.).
@@ -14,3 +14,4 @@
 - When changing invariants or system-wide rules, add/update an ADR under `docs/90-reference/adr/` and reference it from the relevant wiki page.
 
 ---
+- Provider integration reference: [Orgo ↔ Konnaxion](Integration-Orgo-Konnaxion)

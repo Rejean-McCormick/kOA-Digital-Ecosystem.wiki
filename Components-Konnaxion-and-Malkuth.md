@@ -109,3 +109,48 @@ flowchart LR
 * If runtime answers look inconsistent: confirm Malkuth is in deterministic mode and that the active pack identity matches expectations.
 * If an incident occurs: prefer **explicit rollback** to last-known-good/pinned known-good, and preserve the audit trail.
 
+## Konnaxion/eThikos decision handoff to Orgo
+
+Konnaxion has an integration-facing role beyond pack distribution: **eThikos deliberation can produce a Konnaxion-owned decision that becomes governed work in Orgo**.
+
+Target path:
+
+```text
+Konnaxion / eThikos decision
+        ↓ direct authenticated handoff
+Orgo Signal
+        ↓
+WorkflowVersion / Case / Tasks
+```
+
+This is a direct system boundary. UCKK may publish or diffuse the decision, but it is **not required as a relay** and does not take ownership of the decision.
+
+As of 2026-09-12 this direct inbound path is the target contract and still requires runtime validation. The exact stable decision identity must come from the implemented Konnaxion/eThikos contract.
+
+## Provider-owned operational publications from Orgo
+
+Konnaxion can also act as the owner of a business mutation requested by Orgo through an authenticated provider bridge.
+
+This path does not weaken the distribution/runtime invariants above. It adds a separate integration responsibility:
+
+```text
+Orgo IntegrationOperation
+        ↓
+Konnaxion bridge
+        ↓
+Konnaxion-owned service
+        ↓
+World/Release-scoped durable record
+        ↓
+receipt to Orgo
+```
+
+The bridge is transport, not shared persistence. Konnaxion resolves its own World/Release context and performs the mutation through Konnaxion-owned code. Orgo must not write Konnaxion tables directly.
+
+Provider requests must be idempotent. Re-delivery/redrive of the same stable request must not create duplicate business effects.
+
+A response of `accepted` means durable acceptance, not final completion; the final receipt closes the Orgo IntegrationOperation.
+
+The A014 J30 path was validated on 2026-09-12: the recovered Orgo operation reached `SUCCEEDED`, Konnaxion returned a final `succeeded` receipt, and exactly one `day_30` Impact was present for the stable external reference.
+
+See [Integration — Orgo ↔ Konnaxion](Integration-Orgo-Konnaxion) and [Status — 2026-09-12](Status-2026-09-12).

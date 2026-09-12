@@ -17,6 +17,19 @@ An integration is any system that:
 - **Fail-closed.** If verification/validation cannot be proven, do not proceed. No “best effort” activation or truth compilation paths.  
 - **Opaque references.** kOA operational records store opaque references to Kristal artifacts (IDs + manifest refs), not re-parsed Kristal internals.
 
+## Konnaxion/eThikos ↔ Orgo integration
+
+The Konnaxion/eThikos and Orgo boundary has two governed directions:
+
+- **Konnaxion/eThikos → Orgo:** a Konnaxion-owned decision is handed directly to the Orgo Signal boundary and becomes workflow/Case/Task state. UCKK is optional publication/diffusion, not a mandatory relay.
+- **Orgo → Konnaxion:** use the **IntegrationOperation + transactional outbox + provider adapter** pattern for durable Konnaxion-owned effects.
+
+Each system owns mutation of its own state. Cross-system SQL is prohibited. Stable identities, correlation, authentication, idempotency, receipts, and explicit failure handling are required.
+
+The outbound Orgo → Konnaxion J30 path is validated. The corrected direct Konnaxion/eThikos → Orgo decision path remains to be runtime-validated.
+
+See [Integration — Orgo ↔ Konnaxion](Integration-Orgo-Konnaxion) and [Status](Status).
+
 ## Integration entry points (choose what you are)
 
 ### 1) Input producer (upstream)
@@ -60,3 +73,4 @@ Integrations should emit:
 
 - [Integration-Kristal-v4](Integration-Kristal-v4)
 - [Integration-External-systems](Integration-External-systems)
+- [Integration-Orgo-Konnaxion](Integration-Orgo-Konnaxion)

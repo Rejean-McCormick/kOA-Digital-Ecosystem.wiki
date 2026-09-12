@@ -7,7 +7,7 @@ This page is a map of the ecosystem’s components, their responsibilities, and 
 - **Control plane:** Orgo (governance, orchestration, audit)
 - **Truth plane (canonical):** Kristal (Exchange + Runtime Pack)
 - **Resolution plane:** SenTient (Claim-IR → Resolved Claim-IR)
-- **Distribution + interface plane:** Konnaxion (verify/activate/rollback; offline delivery + navigation)
+- **Distribution + interface / civic decision plane:** Konnaxion (verify/activate/rollback; offline delivery + navigation; eThikos deliberation/decision handoff)
 - **Articulation plane:** Architect (Strategy + Render; deterministic outputs + trace)
 - **Execution plane:** SwarmCraft (governed execution + telemetry)
 - **Trust + impact plane (optional):** EkoH (signals/ledger; never mutates canon)
@@ -35,7 +35,7 @@ flowchart LR
 | **Binah**               | Planning: converts mandate + available inputs into an auditable Blueprint (what will be built and how)                       | [Components-Binah](Components-Binah)                                 |
 | **SenTient**            | Resolution: produces explicit, deterministic resolution outputs while preserving ambiguity when needed                       | [Components-SenTient](Components-SenTient)                           |
 | **Kristal + Daat**      | Truth compilation + bridge: compile canonical Exchange + Runtime Pack; enforce pinned Kristal contracts at boundaries        | [Components-Kristal-and-Daat](Components-Kristal-and-Daat)           |
-| **Konnaxion + Malkuth** | Distribution/runtime: verify-before-activate (fail-closed), atomic activation, deterministic rollback; serve offline queries | [Components-Konnaxion-and-Malkuth](Components-Konnaxion-and-Malkuth) |
+| **Konnaxion + Malkuth** | Distribution/runtime plus Konnaxion/eThikos decision handoff: verify-before-activate, deterministic runtime, and direct governed decision delivery to Orgo | [Components-Konnaxion-and-Malkuth](Components-Konnaxion-and-Malkuth) |
 | **Architect**           | Strategy + Render: propose governed work; render deterministic user-facing outputs with trace and “no new facts”             | [Components-Architect](Components-Architect)                         |
 | **SwarmCraft**          | Execution: runs governed tasks, emits telemetry, does not mutate canonical truth directly                                    | [Components-SwarmCraft](Components-SwarmCraft)                       |
 
@@ -45,8 +45,15 @@ kOA components exchange **typed artifacts**, not implicit state. The main pipeli
 
 ## Where the detailed contracts live
 
-* Node-by-node interface specs: see [Architecture / Nodes](Components-%28Nodes%29) (and each node page)
+* Component-level interfaces and responsibilities: see the component pages listed above
 * kOA-owned operational artifacts: see [Artifacts](Artifacts)
-* Kristal artifact contracts/schemas: see [Kristal v4 integration](Kristal-v4-integration) (pinned references; not duplicated here)
+* Kristal artifact contracts/schemas: see [Kristal v4 integration](Integration-Kristal-v4) (pinned references; not duplicated here)
 
 
+
+
+## Cross-system effects
+
+Konnaxion/eThikos can hand an authoritative decision directly to Orgo, where it becomes governed Signal/workflow/Case/Task state. UCKK is optional publication/diffusion for this path, not a mandatory relay.
+
+When Orgo requests a durable effect in another component, use an explicit provider integration. The requesting system records the operation and delivery state; the provider owns its own mutation. See [Integration — Orgo ↔ Konnaxion](Integration-Orgo-Konnaxion).

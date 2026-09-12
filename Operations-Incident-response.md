@@ -195,3 +195,20 @@ Before declaring resolved:
 - **Schema validation errors** → block publish → confirm pinned versions → fix producer/consumer pinning
 - **Untraceable rendered facts** → safe rendering mode → roll back template/model → collect bundles
 - **Unsafe execution behavior** → halt dispatch → isolate tasks → capture telemetry → enforce mandate gates
+
+## Provider bridge outage / dead outbox recovery
+
+Use this pattern when Orgo business work is intact but an external provider was unavailable or unconfigured.
+
+1. Preserve the existing IntegrationOperation and OutboxMessage IDs.
+2. Restore/verify provider health and authentication.
+3. Confirm the Orgo worker is using the intended database and provider configuration.
+4. Redrive the existing dead/failed delivery through the canonical Orgo API/service operation.
+5. Do **not** recreate the originating business workflow just to obtain a new message.
+6. Verify terminal `SUCCEEDED`, not only provider `accepted`.
+7. Verify exactly one provider-owned business effect for the stable idempotency/external reference.
+8. Record the recovery evidence and correlation ID.
+
+Raw SQL repair across systems is not an acceptable recovery mechanism.
+
+Reference: [Integration — Orgo ↔ Konnaxion](Integration-Orgo-Konnaxion).

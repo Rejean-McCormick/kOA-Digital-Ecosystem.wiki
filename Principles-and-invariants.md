@@ -70,3 +70,24 @@ If you’re reviewing a change, confirm:
 - Output is deterministic under pinned context (including error behavior).
 - Rendering cannot invent facts and always provides trace coverage or deterministic refusal.
 - Activation is atomic and rollback target selection is deterministic.
+
+## 11) System ownership across integrations
+
+- A component may request a durable effect in another system, but it must not mutate that system's database directly.
+- Provider-owned state is changed through the provider's owned API/service boundary.
+- Cross-system SQL is forbidden for business integration paths.
+
+## 12) Durable external effects are explicit
+
+- External effects are represented by durable operational state (for example, IntegrationOperation + outbox), not hidden best-effort side effects.
+- Retry/redrive preserves stable idempotency identity.
+- `accepted` is not equivalent to `succeeded` when the provider contract is asynchronous.
+- A final receipt closes the operation; until then, the operation is not terminal-success.
+
+## 13) Decision authority does not move through presentation layers
+
+- A decision remains owned by the system/domain that authoritatively creates it.
+- For the current civic integration, **Konnaxion/eThikos owns decisions made in Konnaxion/eThikos** and hands them directly to Orgo for execution/orchestration.
+- UCKK may publish, display, or diffuse such a decision, but it is not a required relay and does not acquire decision authority merely by presenting it.
+- Orgo does not silently reinterpret deliberative context as a decision; it acts on an explicit governed decision handoff.
+

@@ -43,7 +43,7 @@ flowchart TD
 * **Orgo (control plane):** orchestrates stages, enforces gates, records operational evidence, drives releases.
 * **SenTient (resolver):** turns ambiguous surfaces into explicit resolution outputs (keeps ambiguity explicit when unresolved).
 * **Kristal (truth pivot):** compiles canonical truth artifacts (Exchange) and derived offline artifacts (Runtime Pack).
-* **Konnaxion (distribution + platform):** verifies/activates/rolls back packs; powers offline-first delivery.
+* **Konnaxion (distribution + platform + eThikos decision source):** verifies/activates/rolls back packs; powers offline-first delivery; Konnaxion/eThikos decisions can hand off directly to Orgo.
 * **Architect (renderer):** produces deterministic outputs that cannot introduce new facts and must trace.
 * **SwarmCraft (execution):** executes tasks under constraints; emits telemetry.
 
@@ -60,6 +60,20 @@ flowchart TD
 See: [Principles & invariants](Principles-and-invariants)
 
 ---
+
+## Governed Konnaxion/eThikos ↔ Orgo loop
+
+The corrected integration model is:
+
+```text
+Konnaxion/eThikos decision → Orgo workflow → Konnaxion impact/observation
+```
+
+A Konnaxion/eThikos decision is handed **directly** to Orgo. UCKK may publish or diffuse the decision but is not a required authority relay. In the reverse direction, Orgo external mutations are explicit, idempotent provider operations with transactional outbox delivery, correlation, receipts, and redrive; Konnaxion remains owner of Konnaxion persistence.
+
+The Orgo → Konnaxion J30 path is validated. The direct Konnaxion/eThikos → Orgo path remains the next validation gate.
+
+References: [Status](Status) · [Integration — Orgo ↔ Konnaxion](Integration-Orgo-Konnaxion).
 
 ## What this wiki covers (and what it doesn’t)
 
@@ -79,6 +93,7 @@ See: [Non-goals](Non-goals)
 
 ## How to navigate
 
+* Want current implementation state: [Status](Status)
 * Want the flow: [Lifecycle](Lifecycle)
 * Want the parts: [Components](Components)
 * Want what crosses boundaries: [Artifacts](Artifacts)
@@ -94,5 +109,3 @@ See: [Non-goals](Non-goals)
 * **Integrators:** connecting external systems to ingestion, distribution, or rendering
 * **Operators:** running builds, releases, rollbacks, incident response, and audits
 * **Architects:** evolving contracts and invariants through ADRs
-
-

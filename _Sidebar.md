@@ -1,5 +1,8 @@
 * [Home](Home)
 
+* [Status](Status)
+  * [Status — 2026-09-12](Status-2026-09-12)
+
 * [Principles & invariants](Principles-and-invariants)
 * [Non-goals](Non-goals)
 
@@ -29,6 +32,8 @@
 * [Integration](Integration)
   * [Kristal v4](Integration-Kristal-v4)
   * [External systems](Integration-External-systems)
+  * [Orgo ↔ Konnaxion](Integration-Orgo-Konnaxion)
+  * [A014 validation snapshot](Validation-UCKK-A014-2026-09-12)
 
 * [Glossary](Glossary)
 * [FAQ](FAQ)

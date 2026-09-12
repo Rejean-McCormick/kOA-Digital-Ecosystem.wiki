@@ -65,3 +65,22 @@ No by default. Distribution/activation and runtime use are designed to be compat
 - **Konnaxion**: distribution/activation + rollback safety
 - **Architect**: deterministic rendering (no new facts)
 - **SwarmCraft**: governed execution (optional)
+
+## Is `accepted` the same as successful publication?
+No. In an asynchronous provider contract, `accepted` means the provider durably accepted responsibility for the request. The operation is complete only after a final success receipt/state (`succeeded`).
+
+## Can Orgo write directly into Konnaxion's database?
+No. Orgo may request an effect, but Konnaxion owns mutation of Konnaxion state. The supported pattern is an authenticated provider API/service with idempotency, correlation, and receipts. Cross-system SQL is prohibited.
+
+## What happens if a provider was down and an outbox message became DEAD?
+Repair the provider/configuration and redrive the existing message through the canonical Orgo service/API path. Do not rerun the originating workflow solely to manufacture a new request. Stable idempotency must ensure that recovery produces at most one provider-owned business effect.
+
+## Where is the decision made for the Konnaxion/eThikos → Orgo path?
+In Konnaxion/eThikos. Orgo receives the governed decision handoff and owns execution/orchestration state; it does not become the authority over the originating decision.
+
+## Is UCKK required between Konnaxion and Orgo?
+No. UCKK is optional for publication/diffusion in this integration. The target path is a direct Konnaxion/eThikos → Orgo handoff.
+
+## What is currently validated for A014?
+The Orgo → Konnaxion J30 publication is validated end to end: the recovered IntegrationOperation reached `SUCCEEDED`, Konnaxion recorded exactly one Day-30 Impact, and the final receipt was `succeeded`. The corrected direct Konnaxion/eThikos → Orgo authority path is not yet runtime-validated, so J90/R1 remain on hold.
+

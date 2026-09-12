@@ -100,3 +100,34 @@ Emit, per target: activation attempt events, preflight outcomes (pass/fail + rea
 - [ ] Konnaxion emits verification/activation/rollback signals and Konnaxion State updates. :contentReference[oaicite:32]{index=32}  
 - [ ] Rollback dashboards include success rate, TTR, flapping, and drift detection. :contentReference[oaicite:33]{index=33}  
 - [ ] Trust events (rotate/revoke/verify failures) are recorded and routed to security monitoring and incident response. :contentReference[oaicite:34]{index=34}
+
+## External integration observability
+
+Provider-backed operations should be traceable with one correlation chain across business authorization, outbox delivery, provider handling, and final receipt.
+
+Minimum fields/signals:
+
+```text
+IntegrationOperation ID
+OutboxMessage ID
+provider / operation
+idempotency_key
+correlation_id
+external_reference
+operation status
+outbox status / attempts / last_error
+provider receipt status
+```
+
+Dashboards and incident views must distinguish at least:
+
+```text
+PENDING
+RUNNING
+accepted (non-terminal provider receipt when async)
+SUCCEEDED
+FAILED
+DEAD outbox delivery
+```
+
+An `accepted` receipt must not be rendered as final success unless the provider contract explicitly says it is terminal.

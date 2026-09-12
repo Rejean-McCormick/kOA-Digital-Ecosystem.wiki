@@ -175,3 +175,16 @@ Before connecting an external system, confirm:
 * [Operations](Operations)
 * [Artifacts](Artifacts)
 
+## 7) Provider-owned durable effects
+
+When kOA asks an external system to create or update durable state, the integration must preserve system ownership:
+
+- Orgo records the request as governed integration work;
+- a transactional outbox decouples the business commit from delivery;
+- the external provider performs its own mutation through its own service/API;
+- idempotency prevents duplicate effects during retries/redrive;
+- correlation IDs link both systems' evidence;
+- `accepted` and `succeeded` remain distinct when the provider is asynchronous;
+- cross-system SQL is not an integration mechanism.
+
+The Orgo ↔ Konnaxion bridge is the reference pattern: [Integration — Orgo ↔ Konnaxion](Integration-Orgo-Konnaxion).
