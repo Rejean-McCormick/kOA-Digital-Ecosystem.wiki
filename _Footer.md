@@ -1,17 +1,5 @@
 ---
 
-**kOA Digital Ecosystem Wiki**
+kOA Digital Ecosystem documentation — aligned 2026-09-16
 
-- [Home](Home) · [Status](Status) · [Lifecycle](Lifecycle) · [Components](Components) · [Artifacts](Artifacts) · [Operations](Operations) · [Integration](Integration) · [Glossary](Glossary) · [FAQ](FAQ)
-
-**Normative boundary**
-- Kristal v4 is the source of truth for Kristal artifact contracts (Exchange, Runtime Pack, Validation Report, etc.).
-- This wiki documents kOA architecture, responsibilities, operational workflows, and kOA-native artifacts; it does not duplicate Kristal schemas.
-- See: [Kristal v4 integration](Integration-Kristal-v4)
-
-**Contributing**
-- Propose changes via PRs and link new/updated pages from `_Sidebar.md`.
-- When changing invariants or system-wide rules, add/update an ADR under `docs/90-reference/adr/` and reference it from the relevant wiki page.
-
----
-- Provider integration reference: [Orgo ↔ Konnaxion](Integration-Orgo-Konnaxion)
+Product/platform repositories remain authoritative for their internal contracts and implementation status. Kristal v5 owns Kristal semantics; kOA-Linux owns platform Release Set/release-channel contracts; `kristal_runtime` owns local Runtime Pack active state on kOA-Linux; Koali Spaces owns presentation/Space lifecycle. Interaction Kernel is the target cross-system Profile layer where explicitly adopted.
