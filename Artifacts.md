@@ -6,13 +6,25 @@ Artifacts remain authoritative at their owning system/component.
 |---|---|---|
 | Civic/governance | Konnaxion | DecisionRecord, consultations, readings |
 | Operational/work | Orgo | Signal, WorkflowVersion, Case, Task, IntegrationOperation |
-| Epistemic/reference | Kristal | Structured Epistemic State, Working Exchange, Validation Report, Authority Recognition, Reference Exchange, Reader Policy, Runtime Pack manifest |
+| Acquisition/evidence | EncyKlopedia | source snapshots, provider evidence, referent candidates, corpus-harvest handoff |
+| Epistemic/reference | Kristal | Referent Registry, Structured Epistemic State, Working Exchange, Validation Report, Authority Recognition, Reference Exchange, Reader Policy, Runtime Pack manifest |
+| Consumer projection | UCKK / Univers-Cité or other consumer | projection manifest, Moodle materialization, derived glossary/chronology/media view |
 | Platform release | kOA-Linux | Release Set; registered channel/artifact contracts; lifecycle receipts |
 | Runtime Pack local state | `kristal_runtime` | verification record, active Runtime Pack record, activation/rollback receipts, runtime health |
 | Privileged node lifecycle | kOA Node Agent | privileged-operation/activation/recovery receipts under its contract |
 | Presentation | Koali Spaces | Space definition, presentation/runtime registration, surface descriptors and Space lifecycle state |
 | Cross-system reference | source + adopted integration contract | ArtifactRef, ExportManifest or equivalent source-owned references |
 | Ecosystem build evidence | kOA integration layer | Build Record, when used as non-authoritative correlation/reproducibility evidence |
+
+## Authority rule
+
+```text
+source evidence        != epistemic artifact
+Kristal artifact       != consumer projection
+consumer projection    != second epistemic canon
+Runtime Pack state     != platform Release Set
+presentation artifact  != business authority
+```
 
 ## Release Set
 

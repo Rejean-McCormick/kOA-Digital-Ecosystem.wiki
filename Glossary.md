@@ -50,3 +50,22 @@ Primary Kristal v5 structured epistemic representation.
 
 ## Working Exchange
 Deterministically compiled Kristal Exchange that may precede final validation/recognition.
+
+## EncyKlopedia
+Source discovery/acquisition owner for knowledge-building scopes. Produces immutable evidence/provenance and referent candidates; does not itself confer Kristal validation or recognition.
+
+## Referent Registry
+Kristal-owned domain-neutral identity layer for stable referents. External identifiers such as Wikidata IDs may be attached for matching/provenance but do not replace the internal authority boundary.
+
+## Consumer Projection
+Rebuildable scoped view of pinned Kristal artifacts owned by a consuming system such as UCKK / Univers-Cité. It may materialize application records without becoming the Kristal source of truth.
+
+## Consumer Lens / Primary View
+Consumer-owned navigation priority over a scoped projection, for example people, works, places, installations or processes. It is not a kOA/Kristal ontology rule.
+
+## Derived Index
+Rebuildable consumer navigation structure such as a glossary, chronology or media view. It may link referents and assertions but does not become a second epistemic authority.
+
+## UCKK / Univers-Cité
+Consumer/learning environment that can materialize scoped Kristal projections, including Moodle-facing views, media presentation and derived glossaries, while leaving epistemic authority in Kristal.
+

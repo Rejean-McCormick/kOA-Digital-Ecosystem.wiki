@@ -15,3 +15,9 @@
 13. **Idempotency survives retry/redrive.** Same logical key with different semantic content is a conflict.
 14. **IK adoption is explicit.** Interaction Kernel is the target cross-system Profile layer, but it does not silently replace kOA-Linux internal/component contracts.
 15. **No forced Kristal hop.** Konnaxion↔Orgo remains direct unless an adopted Profile explicitly requires Kristal.
+16. **Operational databases remain product-owned.** Kristal is not a shared transactional store and no integration creates a second writable authority for an Orgo/Konnaxion record.
+17. **Operational-to-Kristal flow is snapshot/export based.** Knowledge compilation consumes immutable source-owned exports/references with provenance; it does not rely on cross-system database writes or distributed commits.
+18. **Runtime query stores are materializations.** Any Runtime Pack table/index/columnar/read-only database representation is derived, non-authoritative and rebuildable from the referenced Kristal artifact and declared inputs.
+19. **No bidirectional authority synchronization.** Product state may produce knowledge and consume ArtifactRefs/projections, but the product database, Kristal artifact and runtime projection do not form peer writable sources of truth.
+20. **Consumer lens is not ontology.** A people-first, process-first, place-first or other primary view is owned by the consumer projection, not imposed by kOA.
+21. **Derived indexes are not a second canon.** Glossaries, chronologies and media views may link referents/assertions but remain rebuildable consumer structures.

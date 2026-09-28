@@ -1,82 +1,39 @@
-# kOA Digital Ecosystem alignment status — 2026-09-16
+# kOA Digital Ecosystem alignment status — current
 
-This page records ecosystem alignment against the supplied Konnaxion, Orgo, Kristal, Interaction Kernel, current kOA-Linux docs/contracts snapshot and current Koali Spaces docs snapshot.
+Current alignment baseline: **2026-09-28**.
 
-## Overall result
+The ecosystem documentation preserves separate authority for source acquisition, operational systems, epistemic artifacts, consumer projections, platform release state, Runtime Pack active state and presentation composition.
 
-The ecosystem documentation is aligned at the ownership/contract level, but adoption and implementation evidence remain system-specific.
-
-| Area | Ecosystem documentation | Current evidence / remaining work |
-|---|---|---|
-| Kristal v5 epistemic model | Aligned | Structured Epistemic State, Working/Reference separation, Reader Policy and non-universal validation gate are preserved |
-| kOA-Linux Runtime Pack ownership | Corrected | `kristal_runtime` owns verification/compatibility/active-state/activation+rollback receipts/runtime health; Node Agent is the narrow privileged host-transition path |
-| kOA-Linux release model | Corrected | Release Set binds compatible `system`, `services`, `governance`, `knowledge` channel versions; Digital Ecosystem Release Record is deprecated as authority |
-| Runtime Activation State | Corrected | Digital Ecosystem no longer creates a parallel authoritative state beside `kristal_runtime` |
-| Koali Spaces ecosystem placement | Added | Optional presentation/composition subsystem; no product, epistemic or host authority |
-| Koali Space activation vs Runtime Pack activation | Aligned | Explicitly separate lifecycles |
-| Koali↔Konnaxion UI pilot | Later evidence present | 2026-09-08 notice records adapter 15/15, Konnaxion backend 148/148, Koali UI 29/29, readiness HTTP 200 and browser navigation verification |
-| Koali current-reference docs | Drift remains in owner repo | `01-product/04-current-vs-target.md` and `15-reference/04-current-implementation-snapshot.md` still say first Konnaxion onboarding is pending |
-| Interaction Kernel | Target architecture | Must not be presented as replacing current kOA-Linux internal/component contracts until explicit adoption/mapping is published |
-| Konnaxion↔Orgo IK handoff | Target/migration | Direct finalized DecisionRecord→Orgo path still requires explicit implementation/conformance evidence |
-| Orgo→Konnaxion durable publication | Target mapping + historical evidence | Product-level IK Profile conformance still required |
-| Da’at→Kristal v5 | Target mapping | Migration/conformance evidence remains owner-repository work |
-
-## Precise kOA-Linux ownership model
+## Current knowledge boundary
 
 ```text
-kOA-Linux platform
-  owns profiles, trust/policy/resource boundaries,
-  artifact admission and release-channel contracts
-
-Release Set
-  binds compatible versions across
-  system / services / governance / knowledge channels
-
-kristal_runtime
-  owns Runtime Pack verification/compatibility,
-  active Runtime Pack record,
-  activation/rollback receipts,
-  runtime health
-
-kOA Node Agent
-  executes narrow authorized privileged node-local
-  activation/recovery transitions when required
+EncyKlopedia acquisition/evidence
+    ↓
+Da’at mapping / ACL
+    ↓
+Kristal referent + epistemic authority
+    ↓
+UCKK / Univers-Cité and other rebuildable consumer projections
 ```
 
-This supersedes the coarser earlier wording that “kOA-Linux owns physical Runtime Pack activation” and supersedes the Digital Ecosystem-created Runtime Activation State as an authority.
+Frozen contract baseline:
 
-## Koali Spaces placement
+- Kristal `5.0.0-rc.3` contract baseline;
+- Referent Registry `kristal.referent-registry/1.0.0`;
+- EncyKlopedia handoff `encyklopedia.corpus-harvest-handoff/1.0.0`;
+- IK `kristal.build.request/1.1.0` and `kristal.artifact.ready/1.1.0`;
+- UCKK projection `uckk.univers-cite-projection/1.0.0`.
 
-Koali Spaces is an optional global experience/presentation subsystem. It composes admitted application surfaces and owns Space lifecycle/presentation state only.
+The supplied Kristal rc.3 metadata does not yet resolve a final immutable commit SHA, so this is a frozen contract baseline rather than proof of a completed immutable release.
+
+## Current projection invariant
 
 ```text
-Koali Space activation
-≠ product business activation
-≠ kOA-Linux release-channel activation
-≠ Kristal Runtime Pack activation
+consumer lens        ≠ ecosystem ontology
+derived glossary     ≠ parallel epistemic canon
+consumer projection  ≠ Kristal source of truth
 ```
 
-A Koali view of Kristal/Runtime Pack material must preserve relevant status, certainty, authority and Reader Policy labels. Rendering does not compile, validate or recognize authority.
+See [Status — 2026-09-28](Status-2026-09-28) and [Knowledge acquisition and projection](Knowledge-Projection).
 
-## Interaction Kernel status
-
-Interaction Kernel remains the target cross-system protocol/Profile layer for selected ecosystem boundaries. Current kOA-Linux documentation already defines its own canonical interaction types and contracts; therefore Digital Ecosystem treats IK adoption as explicit and system-specific rather than already universal.
-
-Claims such as `governance.decision.execute` or `accountability.impact.publish` describe target/mapped Profiles until the owning product/platform contracts publish matching conformance evidence.
-
-## Deprecated Digital Ecosystem authorities
-
-The following are retained only for compatibility/history:
-
-- `Release Record v2` as an authoritative release object — use kOA-Linux Release Set and owner receipts instead;
-- `Runtime Activation State` as a kOA-Linux authoritative record — use `kristal_runtime` owner records instead;
-- `Konnaxion State` as universal Runtime Pack activation state;
-- active Kristal v4 integration pages — retained as historical migration documentation only.
-
-## Product-repository updates still required
-
-1. **Koali Spaces:** update the two current-state reference pages that still say first real Konnaxion onboarding is pending; replace “Kristal: verrou de vérité” / “assertion canonique” terminology with v5 epistemic/authority language.
-2. **kOA-Linux:** mount/link official subsystem documentation at reserved subsystem paths; continue contract/code convergence items already identified in `CODE_ALIGNMENT_NOTES.md` (including language-pack discriminator compatibility and generator/validator alignment).
-3. **Konnaxion + Orgo:** publish explicit IK Profile adoption/conformance for the intended handoff/publication paths.
-4. **Da’at:** publish verified Kristal v5 mapping/conformance against the pinned release.
-5. **Digital Ecosystem:** future updates should reference owner contracts rather than introduce new authority records when a product/platform already owns the state.
+Earlier platform/runtime reconciliation remains documented in [Status — 2026-09-16](Status-2026-09-16).

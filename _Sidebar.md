@@ -1,6 +1,7 @@
 * [Home](Home)
 
 * [Status](Status)
+  * [Status — 2026-09-28](Status-2026-09-28)
   * [Status — 2026-09-16](Status-2026-09-16)
   * [Historical validation snapshot — 2026-09-12](Validation-UCKK-A014-2026-09-12)
 
@@ -31,6 +32,7 @@
   * [Incident response](Operations-Incident-response)
 
 * [Integration](Integration)
+  * [Knowledge acquisition & projection](Knowledge-Projection)
   * [Interaction Kernel](Integration-Interaction-Kernel)
   * [Kristal v5](Integration-Kristal-v5)
   * [Koali Spaces](Integration-Koali-Spaces)

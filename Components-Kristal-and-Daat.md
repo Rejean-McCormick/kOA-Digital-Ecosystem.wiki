@@ -1,61 +1,53 @@
-# Kristal and Da'at
+# Kristal, Da’at and the knowledge boundary
 
-Kristal is the ecosystem's **structured epistemic/reference system**. Da'at is the **Kristal integration boundary** used by the kOA ecosystem.
+Kristal is the ecosystem's **structured epistemic/reference system**. Da’at is the anti-corruption/mapping boundary used to enter Kristal-native contracts.
 
-## Kristal v5 lifecycle
-
-The active model is not a single “truth pipeline”. The principal lifecycle is:
+## Current authority flow
 
 ```text
-source / native input
+source/provider discovery
         ↓
-Structured Epistemic State
+EncyKlopedia
         ↓
-Working Exchange
+Da’at
         ↓
-validation / review / authority recognition
+Kristal
         ↓
-Reference Exchange (when recognized for a declared scope)
-        ↓
-Runtime Pack (policy-dependent)
+UCKK / Univers-Cité and other consumers
 ```
 
-Claim-IR and Resolved Claim-IR remain supported extractor/resolution profiles, but they are not mandatory universal stages.
+## Kristal lifecycle
 
-## Epistemic distinctions
+```text
+Structured Epistemic State
+    ↓ compile
+Working Exchange
+    ↓ review / validation / authority recognition
+Reference Exchange
+    ↓ policy-dependent derivation
+Runtime Pack / consumer projection
+```
 
-Kristal v5 keeps these concepts separate:
+Claim-IR and Resolved Claim-IR may exist in extraction/resolution profiles, but they are not mandatory universal stages.
 
-- assertion status;
-- certainty level;
-- validation status;
-- `validated_as` classification;
-- authority channel and scope;
-- recognition status;
-- reader policy.
+## Referent identity
 
-A signature proves integrity/authorship under its key context; it does not automatically mean that content is validated, certain or authority-recognized.
+The current baseline uses **Referent Registry `1.0.0`** as a domain-neutral identity layer. External identifiers may support matching/provenance; they do not replace Kristal-owned referent semantics or assertion status.
 
-## Working vs Reference
+## EncyKlopedia responsibilities
 
-A **Working Exchange** is deterministic and content-addressed but may contain unreviewed, disputed or rejected material with explicit labels.
+EncyKlopedia owns source discovery/acquisition, provider resolution, immutable evidence/provenance, source snapshots and referent candidates. It does not validate epistemic truth merely by acquiring material.
 
-A **Reference Exchange** is an Exchange recognized as a reference by declared authority channel(s) for a declared scope.
+## Da’at responsibilities
 
-Validation is not a universal compile blocker. Production policies may require validation/recognition before reference publication, distribution or activation.
+Da’at maps source/IK-facing payloads into Kristal-native contracts, enforces the declared mapping/ACL boundary and preserves provenance. It does not become owner of source operational state or Kristal authority semantics.
 
-## Da'at responsibilities
+## Kristal responsibilities
 
-Da'at:
+Kristal owns referent semantics, assertions, evidence/provenance, certainty, validation, authority recognition, Reader Policy and related epistemic artifacts.
 
-- maps ecosystem/IK requests to Kristal-native contracts;
-- preserves source ownership and provenance;
-- preserves epistemic labels and authority scope;
-- returns ArtifactRefs/status rather than transferring domain ownership;
-- must not collapse Working and Reference status.
+## UCKK / Univers-Cité responsibilities
 
-Da'at does not turn an Orgo or Konnaxion record into “truth” merely because it crosses the boundary.
+UCKK owns scoped consumer projection choices such as primary view, Moodle materialization, derived glossary, media presentation and local learning/campus state. A projection is rebuildable from a pinned Kristal state and does not become the Kristal source of truth.
 
-## Pinned dependency
-
-The current ecosystem baseline pins Kristal `5.0.0-rc.1`, tag `v5.0.0-rc.1`, commit `af703bf02ee04a69a5f2ad6694fa8b8e56ae2b19`, canonicalization profile `kristal.v5:jcs-rfc8785` version `1`.
+See [Knowledge acquisition and projection](Knowledge-Projection).
