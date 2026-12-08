@@ -16,6 +16,32 @@ Artifacts remain authoritative at their owning system/component.
 | Cross-system reference | source + adopted integration contract | ArtifactRef, ExportManifest or equivalent source-owned references |
 | Ecosystem build evidence | kOA integration layer | Build Record, when used as non-authoritative correlation/reproducibility evidence |
 
+## Authority-preserving layers
+
+> Source: `docs/1-Overview/Artifacts.md`. The scope, version and qualification limits of the cited source apply; no tests were rerun for this wiki update.
+
+### Authority-preserving knowledge layers
+
+```text
+1. Acquisition evidence
+   source/provider-owned facts + EncyKlopedia immutable handoff
+       ↓
+2. Kristal v6 knowledge artifacts
+   referents, assertions, valuations, applicability, roles, validation/recognition
+       ↓
+3a. Runtime/query materialization
+    Runtime Pack / derived indexes / read models
+
+3b. Consumer projection
+    UCKK / Moodle / glossary / media presentation
+```
+
+Layers 3a/3b are derived and rebuildable. Neither becomes a second source of epistemic truth.
+
+### Operational source state
+
+Mutable product state remains product-owned. When knowledge is derived from it, the boundary uses an immutable source export/evidence reference with provenance rather than dual-writing the same record into Kristal.
+
 ## Authority rule
 
 ```text

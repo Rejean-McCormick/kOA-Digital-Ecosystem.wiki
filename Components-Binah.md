@@ -1,7 +1,7 @@
 # Binah — Blueprint
 
 **Normative for kOA:** YES  
-**External normative reference:** Kristal v5 (pinned)
+**External normative reference:** Kristal v6 (pinned historical integration lane)
 
 Binah is the planning node that turns a **Mandate** + **available inputs** into a **Blueprint**: an explicit, auditable plan describing what will be built, how it will be grounded, and which downstream nodes execute each step.
 
@@ -108,5 +108,5 @@ Binah must refuse to emit a Blueprint if any of the following are true:
 ## Related pages
 
 - Components: Orgo, Chokmah, SenTient, Daat, Konnaxion
-- Artifacts: Mandate Bundle, Build Record, Release Record
+- Artifacts: Mandate Bundle, Build Record, Release Set / owner receipts
 - Operations: Pipeline, Releases, Rollbacks

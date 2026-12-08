@@ -2,6 +2,20 @@
 
 External systems integrate through explicit adapters/contracts, source-owned exports/references and adopted cross-system Profiles where applicable. Shared mutable state is not an integration contract.
 
+## Directional interchange and language tools
+
+> Source: `docs/1-Overview/Integration-External-systems.md`. The scope, version and qualification limits of the cited source apply; no tests were rerun for this wiki update.
+
+### UCKK directional interchange and projection
+
+kOA-Linux defines separate `publish_to_uckk` and `import_from_uckk` contracts. They preserve source/destination authority and do not imply shared databases or background bidirectional synchronization.
+
+Separately, `uckk.univers-cite-projection/1.0.0` defines a rebuildable consumer projection over pinned Kristal state. Moodle/campus state remains UCKK-owned; the projection does not become the epistemic canon.
+
+### SemantiK / GF tooling boundary
+
+GF Wordbench, SemantiK Architect, SemantiK Runtime Orchestrator, LevelUpDiag and GF Observatory retain separate ownership. Release orchestration may coordinate them through external filesystem/process contracts, but does not transfer grammar, semantic, diagnostic or observation authority.
+
 ## Safe entry patterns
 
 - command: explicit intent to the owning receiver;

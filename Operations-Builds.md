@@ -1,6 +1,8 @@
 # Build operations
 
-Build operations use **Build Record v2** and Kristal v5 semantics.
+> **Scope note:** any `Working Exchange` / v5 terminology on this page is a historical lifecycle illustration, not a claim that v5 is the latest Framework contract. Consult [frozen v6](Integration-Kristal-v6), [C0/v10](Integration-C0-Kristal-v10) and [current status](Status) for qualification gates.
+
+This frozen integration lane uses **Build Record v2** and Kristal v6 semantics. The final system and v11 target remain separate from this pinned lifecycle.
 
 ## Knowledge build sequence
 
@@ -8,7 +10,7 @@ A Profile may use:
 
 ```text
 native/source input
-  -> Structured Epistemic State
+  -> Kristal State
   -> Working Exchange
   -> validation/review
   -> authority recognition
@@ -20,7 +22,7 @@ Claim-IR/Resolved Claim-IR may appear when an extractor/resolver Profile require
 
 ## Gates
 
-Do not use the historical universal rule “validation failure means compile must not run”. Instead record separate status and enforce the gate appropriate to the requested transition:
+Compilation, validation, recognition, publication and activation use separate stage-specific gates. Record each status and enforce the gate appropriate to the requested transition:
 
 - compile eligibility;
 - reference eligibility;

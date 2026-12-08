@@ -1,39 +1,32 @@
-# kOA Digital Ecosystem alignment status — current
+# kOA Digital Ecosystem — status and qualification (snapshot 2026-10-27)
 
-Current alignment baseline: **2026-09-28**.
+> **Archive notice:** This page summarizes the October 2026 reconciliation. For the final design use [Final System](Final-System); for the newer time-scoped engineering evidence use [Implementation Status](Implementation-Status).
 
-The ecosystem documentation preserves separate authority for source acquisition, operational systems, epistemic artifacts, consumer projections, platform release state, Runtime Pack active state and presentation composition.
+**Scope:** reconciliation of the supplied local `kOA-Digital-Ecosystem` repository snapshot against a local wiki copy. Repository `docs/status/current.md` is the current *documentary maturity map*. This page does **not** verify current remote HEAD, production operations or any owner repository's latest release.
 
-## Current knowledge boundary
+## Read status correctly
 
-```text
-EncyKlopedia acquisition/evidence
-    ↓
-Da’at mapping / ACL
-    ↓
-Kristal referent + epistemic authority
-    ↓
-UCKK / Univers-Cité and other rebuildable consumer projections
-```
+**Documented / specified ≠ implemented ≠ tested locally ≠ qualified across owner boundary ≠ production-proven.** Every claim below is confined to its cited owner and test scope.
 
-Frozen contract baseline:
+| Area | Documented position | Remaining gates |
+|---|---|---|
+| **Konnaxion ↔ Orgo** | Local integrated E2E **qualified 2026-09-21** for `governance.decision.execute/1.0.0` and `accountability.impact.publish/1.0.0`, including idempotent replay controls | Not a declaration of full production operation or all adapters |
+| **Frozen knowledge lane** | Pinned Kristal Standard **6.0.0**, Referent Registry **1.0.0**, IK `kristal.build.request/2.0.0` and `kristal.artifact.ready/2.0.0`; UCKK projection `1.0.0` | Historical frozen *contract alignment*, not latest Framework HEAD or universal E2E evidence |
+| **Newer EncyK handoff / C0** | `encyk.source-evidence-handoff/2.0.0` identified for Médiathèque in owner coordination | Actual receiver receipt, replay/rejection and old-v1 mapping unqualified |
+| **Kristal v9/v10 GitHub lane** | Semantic v9 state remains separate from draft v10 GitHub hosting/read and publication | Exact approved pins, qualified read-surface, scoped authorization and real E2E remain open |
+| **Tandem VPS profile** | Operator selected **Linux VPS + Docker + Konnaxion Capsule Agent** on 2026-10-18. Local FakePlant and Lot1A/Lot1B checks reported | Agent Lot1C independent measurement/PEP, real VPS, rollout, rollback, ACL and production not qualified |
+| **Skope / Ékole** | Local standalone working-scope tool and educational authoring/projection features documented | No qualified Skope↔Ékole handoff, v10 publication or live Moodle write established |
+| **Konstellation Publisher** | Candidate `0.2.0-alpha.1` local preflight/package preparation documented 2026-10-27 | Remote publication intentionally disabled, deployment qualification missing |
 
-- Kristal `5.0.0-rc.3` contract baseline;
-- Referent Registry `kristal.referent-registry/1.0.0`;
-- EncyKlopedia handoff `encyklopedia.corpus-harvest-handoff/1.0.0`;
-- IK `kristal.build.request/1.1.0` and `kristal.artifact.ready/1.1.0`;
-- UCKK projection `uckk.univers-cite-projection/1.0.0`.
+## Keep historical records separate
 
-The supplied Kristal rc.3 metadata does not yet resolve a final immutable commit SHA, so this is a frozen contract baseline rather than proof of a completed immutable release.
+- [Status — 2026-09-28](Status-2026-09-28): archived **Kristal v5 RC** contract assessment, *not* the current frozen v6 lane.
+- [Status — 2026-09-16](Status-2026-09-16): past platform/space ownership reconciliation.
+- [Status — 2026-09-12](Status-2026-09-12): dated prior integration status.
+- [2026-10-27 evidence and limits](Documentation-Evidence-2026-10-27): where to validate these claims in this repository.
 
-## Current projection invariant
+## Safety and authority
 
-```text
-consumer lens        ≠ ecosystem ontology
-derived glossary     ≠ parallel epistemic canon
-consumer projection  ≠ Kristal source of truth
-```
+Do not move source evidence to epistemic canon by handoff; do not give an IK envelope ownership of participant data; do not treat a Release Set as Kristal recognition, Runtime Pack activation as Space activation, or a candidate as an admitted public publication.
 
-See [Status — 2026-09-28](Status-2026-09-28) and [Knowledge acquisition and projection](Knowledge-Projection).
-
-Earlier platform/runtime reconciliation remains documented in [Status — 2026-09-16](Status-2026-09-16).
+**Primary source paths:** `docs/status/current.md`, `docs/status/2026-09-21-konnaxion-orgo-ik-e2e-qualification.md`, `docs/2-Technical-Reference/40-integration/orchestration-c0/README.md`, `docs/2-Technical-Reference/40-integration/tandem-vps-capsule-agent/README.md`.

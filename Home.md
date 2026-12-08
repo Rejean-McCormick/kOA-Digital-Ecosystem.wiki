@@ -1,19 +1,28 @@
 # kOA Digital Ecosystem — final-system architecture
 
-> **Design reference, not a deployment statement.** This wiki is a reading interface for the final kOA system specification provided in the repository. The product repositories retain authority for their APIs, code, schemas, release policies and runtime states. The supplied offline source material is dated **2026-11-09**; current remote Git HEAD and production deployments have not been verified.
+> **December 7, 2026 snapshot update.** C0 now records 55 repository roles and 26 target interfaces; the 53-snapshot ledger remains historical. The November 23 audit and post-overlay reconciliation are separate evidence, not deployment maturity.
+
+- [C0 Reconciliation and Owner Evidence](C0-Reconciliation-and-Owner-Evidence)
+- [Architecture multilingue cible](Architecture-multilingue-cible)
+
+> **Design reference, not a deployment statement.** This wiki is a reading interface for the final kOA system specification provided in the repository. The product repositories retain authority for their APIs, code, schemas, release policies and runtime states. The generated target mirrors are from the earlier baseline; owner-code evidence uses the **2026-12-07** snapshot; current remote Git HEAD and production deployments have not been verified.
+
+## Architecture reading path
+
+[24 functional chains: owner evidence cross-reference](Functional-Chains-Owner-Evidence)
 
 ## Start with the final system
 
-1. **[Final-system architecture and navigation](Final-System)** — purpose, owner boundaries, design status, and the 53-repository portfolio.
+1. **[Final-system architecture and navigation](Final-System)** — purpose, owner boundaries, design status, and the historical 53-repository portfolio (see the 55-role reconciliation above).
 2. **[Cumulative functional architecture](Functional-Chains)** — 24 independent yet composable functional chains, from source research through knowledge publication, learning, operations, security, language, and recovery.
 3. [System-wide ownership](Final-Architecture), [journeys](Final-Journeys), and [26 proposed owner boundaries](Final-Boundaries).
-4. [Repository roles — 53 products and tools](Final-Portfolio) and [chain-by-chain repository coverage](Functional-05-repository-coverage).
+4. [Historical 53-repository portfolio (55-role baseline recorded separately)](Final-Portfolio) and [chain-by-chain repository coverage](Functional-05-repository-coverage).
 5. [Cross-chain scenarios](Functional-04-cross-chain-compositions), [acceptance criteria](Functional-06-qualification-and-acceptance), and [code-alignment backlog](Functional-07-code-alignment-backlog).
 6. **[Evidence and implementation status](Implementation-Status)** — separate from the final-system design. [Code snapshot reconciliation](Final-Snapshot-Reconciliation) specifies the offline provenance limits.
 
 ## Documentation and diagnostics hinges
 
-The [ecosystem tooling map](Ecosystem-Tooling) explains the read-only roles of **[kOA Doc Server](https://github.com/Rejean-McCormick/kOA-Doc-Server)** (local repository documentation, wikis, RepoSurveyor profiles, provenance-aware exports) and **[kOADiag](https://github.com/Rejean-McCormick/kOADiag)** (scoped cross-repository diagnostics and evidence). Both are companion repositories, separate from the 55-entry C0 identity register and the 53-role target design. See the [repository inventory](Repository-Inventory) for the canonical scope, and consult owner evidence for qualification claims.
+The [ecosystem tooling map](Ecosystem-Tooling) explains the read-only roles of **[kOA Doc Server](https://github.com/Rejean-McCormick/kOA-Doc-Server)** (local repository documentation, wikis, RepoSurveyor profiles, provenance-aware exports) and **[kOADiag](https://github.com/Rejean-McCormick/kOADiag)** (scoped cross-repository diagnostics and evidence). Both are companion repositories, separate from the registered owner baseline and the historical 53-role target mirror. See the [repository inventory](Repository-Inventory) for the canonical scope, and consult owner evidence for qualification claims.
 
 ## Owner-governed architecture
 
@@ -45,3 +54,7 @@ The ecosystem is **federated**: a knowledge compilation does not grant publicati
 Earlier component and integration views remain available for understanding scoped contracts: [Components](Components), [Integrations](Integration), [Kristal v6 pinned lane](Integration-Kristal-v6), [C0/v10 coordination](Integration-C0-Kristal-v10), [Konnaxion–Orgo E2E](Integration-Orgo-Konnaxion), and [operations](Operations). They are **not** the organizing architecture of the final system. Read them alongside [the target ownership model](Final-Architecture) and [current implementation evidence](Implementation-Status).
 
 The wiki pages under `Final-*`, `Functional-*` and `FC-*` are generated from canonical Markdown. [Wiki synchronization procedure](Final-System) links to the repository source; do not make independent semantic edits to generated mirror pages.
+
+## December 8 — Kamel and Inkuisite
+
+Two additional owner identities are registered outside the unchanged 55-role target baseline. Kamel owns modular cards/decks; Inkuisite owns independent competency examinations and source results (Ekole-first, future UCKK host and standalone). CertifiKation is the target multisource results registry, not the source grading authority. No adopted runtime handoff or architectural admission follows from registration. See [Components](Components) and the [C0 coordination supplement](https://github.com/Rejean-McCormick/kOA-Digital-Ecosystem/blob/main/docs/2-Technical-Reference/40-integration/kamel-inkuisite/README.md).

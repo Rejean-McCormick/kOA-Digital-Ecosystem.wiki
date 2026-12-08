@@ -4,6 +4,14 @@ Konnaxion owns civic/public state, deliberation, consultations, readings, Decisi
 
 “Malkuth” remains a conceptual runtime/application role only; it is not an activation authority by itself.
 
+## Katalyse coordination
+
+> Source: `docs/1-Overview/Components-Konnaxion-and-Malkuth.md`. The scope, version and qualification limits of the cited source apply; no tests were rerun for this wiki update.
+
+### Katalyse — 2026-11-30 coordination supplement
+
+Keen Konnect remains the stable collaborative core; Katalyse consumes context and returns structured proposals. C0 return loop (`docs/2-Technical-Reference/40-integration/katalyse/README.md`).
+
 ## Konnaxion boundaries
 
 - Konnaxion can own desired/application selection for knowledge or product experiences.

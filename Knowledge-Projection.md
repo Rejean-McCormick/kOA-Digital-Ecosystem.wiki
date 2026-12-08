@@ -1,87 +1,45 @@
-# Knowledge acquisition and projection
+# Knowledge acquisition and consumer projection
 
-kOA separates **acquisition**, **epistemic authority**, **transport** and **consumer projection** so that no application silently becomes the source of truth for another system.
+> **Compatibility-only view:** The EncyKlopedia acquisition role below belongs to a frozen older contract lane. For the final system Skope/EncyK handles research, Médiathèque owns custody, and EncyKlopedia is a read-oriented consumer. See [FC-01 to FC-06](Functional-Chains), [Final Architecture](Final-Architecture) and [Implementation Status](Implementation-Status).
 
-## Authority flow
+No knowledge handoff collapses **acquisition**, **epistemic validation/recognition**, **transport** or **consumer read surfaces** into one authority.
 
-```text
-source/provider discovery
-        ↓
-EncyKlopedia
-  acquisition evidence + referent candidates
-        ↓  encyklopedia.corpus-harvest-handoff/1.0.0
-Da’at
-  mapping / ACL / contract adaptation
-        ↓
-Kristal
-  Referent Registry + epistemic artifacts
-        ↓  kristal.artifact.ready/1.1.0
-UCKK / Univers-Cité and other consumers
-  rebuildable scoped projections
-```
-
-## Frozen contract baseline
+## Frozen v6 / IK v2 / UCKK contract lane
 
 ```text
-Kristal                    5.0.0-rc.3 contract baseline
-Referent Registry          kristal.referent-registry/1.0.0
-knowledge-model bundle     sha256:07fe0527ab29a4b40870efdd0c9e0c67c91de919e5428047245b2a2c04f8ea98
-EncyKlopedia handoff        encyklopedia.corpus-harvest-handoff/1.0.0
-IK build request            kristal.build.request/1.1.0
-IK artifact-ready event     kristal.artifact.ready/1.1.0
-UCKK projection             uckk.univers-cite-projection/1.0.0
+EncyKlopedia acquisition evidence and referent candidates
+   encyklopedia.corpus-harvest-handoff/1.0.0  (historical pinned lane)
+       ↓
+Interaction Kernel kristal.build.request/2.0.0
+       ↓
+Da'at mapping / ACL → Kristal Standard 6.0.0
+                      Referent Registry 1.0.0
+       ↓
+Interaction Kernel kristal.artifact.ready/2.0.0
+       ↓
+UCKK uckk.univers-cite-projection/1.0.0
+       ↓
+Scoped, rebuildable Moodle / glossary / educational presentation
 ```
 
-The supplied Kristal rc.3 metadata identifies tag `v5.0.0-rc.3` but does not resolve a final immutable commit SHA. kOA therefore treats it as a frozen **contract baseline**, not proof of a completed immutable release.
+The frozen identity uses pinned manifest/core-contract digests. It is **not** a declaration that Framework v6 is the current release or that all hops are production-proven. The previous wiki v5 RC / `1.1.0` description is preserved in [Kristal v5 history](Integration-Kristal-v5) and [2026-09-28 snapshot](Status-2026-09-28).
 
-## Ownership
+## Historical v6 lane ownership (not final-system authority map)
 
-### EncyKlopedia
+- EncyKlopedia: provider resolution, immutable source evidence, provenance and referent candidates; **not** truth validation.
+- Da'at: mapping and ACL at the receiving Kristal-native boundary; **not** source or Kristal semantic authority.
+- Kristal: referent identity, typed state, validation, recognition, Reader Policy and controlled actionability semantics; **not** Orgo execution authority.
+- UCKK/Univers-Cité: scoped consumer projections, local pedagogy/campus/Moodle state and derived views; **not** Kristal canon.
+- IK: selected cross-system Profile transport; **not** participant-state ownership.
 
-Owns source discovery/acquisition, provider resolution, immutable evidence, provenance and referent candidates. Wikidata, Project Gutenberg, VIAF and similar systems are external sources/identifiers; their presence does not confer Kristal authority.
+A glossary, chronology, media index or primary navigation lens is a **derived projection**, not a parallel ecosystem-wide ontology. External identifiers (Wikidata, Gutenberg, VIAF) are references/providers, not automatic source authority.
 
-### Da’at
+## Later, separately qualified owner interfaces
 
-Owns the integration mapping/ACL boundary into Kristal-native contracts. It preserves source identity and provenance without becoming the owner of source state or Kristal semantics.
+The C0 register distinguishes EncyKlopedia `0.12.0` **`encyk.source-evidence-handoff/2.0.0` → Médiathèque** from the frozen `encyklopedia.corpus-harvest-handoff/1.0.0` path; a real receiver handoff and replay/rejection tests are still unqualified. Semantic v9 commitments and draft v10 GitHub hosting/read and publication are also separately coordinated, without silently replacing v6 contracts or granting publication.
 
-### Kristal
+## Final-system target and December snapshot
 
-Owns domain-neutral referent semantics, Structured Epistemic State, assertions, evidence/provenance, certainty, validation, authority recognition and related epistemic artifacts.
+The final-system chain distinguishes Skope/EncyK research and acquisition, Médiathèque source custody, DaaT explicit source mapping, Kristal semantic ownership, authorized knowledge release and EncyKlopedia read-oriented consumption. Framework v11 draft.4 is additive to the pinned historical lane. Private EncyK V9 projection compatibility evidence remains dated; it is not a proof of a V10 RC4 admission adapter. Do not insert DaaT into an internal native handoff absent an adopted boundary. See [Functional Chains](Functional-Chains) and [Functional-Chains-Owner-Evidence](Functional-Chains-Owner-Evidence).
 
-### UCKK / Univers-Cité
-
-Owns consumer projection choices such as scope membership, primary navigation view, Moodle materialization, media presentation and derived indexes such as a glossary or chronology. The projection is rebuildable from a pinned Kristal state and does not become the Kristal source of truth.
-
-## Consumer lens is not ontology
-
-A consumer may choose a domain-appropriate primary lens:
-
-```text
-Christian intellectual corpus → people / works
-industrial corpus             → installations / processes
-art corpus                    → artists / works
-historical corpus             → actors / events / places
-```
-
-These are **consumer projection choices**. kOA does not impose a universal people-first, concept-first, process-first or place-first ontology.
-
-## Glossary and other derived indexes
-
-A concept may be a first-class referent without becoming a mandatory navigation axis parallel to people or processes. A consumer glossary normally acts as a derived transversal index over concepts linked to assertions, actors, works and sources.
-
-```text
-consumer glossary / chronology / media view
-    = rebuildable projection
-    ≠ epistemic canon
-```
-
-## Non-confusions
-
-```text
-external identifier       ≠ internal authority
-acquisition evidence      ≠ validated knowledge
-consumer primary view     ≠ Kristal ontology
-consumer glossary         ≠ parallel epistemic canon
-Moodle/application record ≠ Kristal artifact
-projection membership     ≠ source authority
-```
+See [Kristal v6](Integration-Kristal-v6), [C0 / v10](Integration-C0-Kristal-v10), and repository `docs/2-Technical-Reference/40-integration/knowledge-projection.md`.

@@ -1,5 +1,7 @@
 # Glossary
 
+> The [final-system functional glossary](Functional-08-glossary) takes precedence for target terminology. Older v5/v6-specific entries below remain scoped compatibility language.
+
 ## ArtifactRef
 Boundary reference to a source-owned artifact. It does not transfer ownership.
 
@@ -52,7 +54,13 @@ Primary Kristal v5 structured epistemic representation.
 Deterministically compiled Kristal Exchange that may precede final validation/recognition.
 
 ## EncyKlopedia
-Source discovery/acquisition owner for knowledge-building scopes. Produces immutable evidence/provenance and referent candidates; does not itself confer Kristal validation or recognition.
+Read-oriented multilingual encyclopedia and knowledge-presentation consumer in the final architecture. The similarly named acquisition role in earlier v6 material is preserved as historical contract context, not the final product responsibility.
+
+## Skope / integrated EncyK
+Bounded research scopes, provider intake and noncanonical acquisition candidates; not the owner of source custody or Kristal canonical validation.
+
+## Médiathèque
+Durable source/snapshot/representation custody with provenance and integrity receipts; not a semantic recognition authority.
 
 ## Referent Registry
 Kristal-owned domain-neutral identity layer for stable referents. External identifiers such as Wikidata IDs may be attached for matching/provenance but do not replace the internal authority boundary.

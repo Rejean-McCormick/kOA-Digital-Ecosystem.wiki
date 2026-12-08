@@ -2,6 +2,14 @@
 
 Observability follows authoritative owners rather than creating a synthetic global state.
 
+## Diagnostic and documentary observability
+
+> Source: `docs/1-Overview/Operations-Observability.md`. The scope, version and qualification limits of the cited source apply; no tests were rerun for this wiki update.
+
+### Ecosystem diagnostic and documentary observability
+
+**kOADiag** provides opt-in, scope-limited cross-repository observations (static boundaries, API routes, events, IK and C0 port checks, and owner-provided E2E evidence). **kOA Doc Server** presents documents, independent wiki checkouts, RepoSurveyor profiles and provenance-aware exports. Neither application owns product state or qualifies a release. See the [companion-tool and hinge-repository map](Ecosystem-Tooling).
+
 ## Runtime Pack
 
 Observe `kristal_runtime` verification, active Runtime Pack identity, activation/rollback receipts and runtime health. Observe kOA Node Agent receipts separately when a privileged host transition occurs.

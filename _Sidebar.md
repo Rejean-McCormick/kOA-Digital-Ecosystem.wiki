@@ -5,7 +5,7 @@
   * [Ownership and state](Final-Architecture)
   * [Journeys](Final-Journeys)
   * [26 target boundaries](Final-Boundaries)
-  * [53 repository roles](Final-Portfolio)
+  * [Historical portfolio — 53 roles](Final-Portfolio)
 * **[Functional chains — all 24](Functional-Chains)**
   * [Common system model](Functional-00-system-model)
   * [Authority](Functional-01-authority-and-ownership)
@@ -25,6 +25,7 @@
   * [53 code snapshot sources](Final-Snapshot-Reconciliation)
   * [Repository inventory](Repository-Inventory)
   * [Doc Server & kOADiag — hinge tools](Ecosystem-Tooling)
+  * [kOADiag — current operations](kOADiag-Operations)
 
 **Technical references (earlier scoped evidence)**
 
@@ -60,3 +61,12 @@
 * [Non-goals](Non-goals)
 * [Glossary](Glossary)
 * [FAQ](FAQ)
+
+**December 2026 updates**
+
+- [C0 Reconciliation and Owner Evidence](C0-Reconciliation-and-Owner-Evidence)
+- [Architecture multilingue cible](Architecture-multilingue-cible)
+
+- [Contract shapes in the snapshot](Snapshot-Contract-Reference)
+
+- [Page index](Page-Index)

@@ -1,6 +1,16 @@
 # Architect
 
+> **Version note:** references to Kristal v5 below describe the historical integration profile. The frozen v6 alignment and later C0/v10 coordination are documented separately in [Kristal v6](Integration-Kristal-v6) and [C0 / v10](Integration-C0-Kristal-v10).
+
 Architect is an **articulation/planning/rendering capability**. It transforms eligible knowledge and operating context into plans or user-facing representations without inventing new factual claims.
+
+## Konstellation consumption boundary
+
+> Source: `docs/1-Overview/Components-Architect.md`. The scope, version and qualification limits of the cited source apply; no tests were rerun for this wiki update.
+
+### Consommateur Konstellation
+
+Le profil candidat `konstellation-explorer-1` décrit la présentation structurée des explorations. Voir le contrat d’intégration (`docs/2-Technical-Reference/40-integration/konstellation/index.md`). Son activation exige un RuntimeSet qualifié; l'application cliente ne publie pas ses propres grammaires.
 
 ## Kristal v5 input rule
 

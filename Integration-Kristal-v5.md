@@ -1,8 +1,24 @@
-# Integration — Kristal v5
+# Integration — Kristal v5 (historical RC alignment)
 
-kOA integrates against the frozen Kristal v5 contract baseline. Kristal remains the sole normative authority for its schemas, referent semantics and epistemic lifecycle.
+> **Historical reference only.** This 5.0.0-rc.3 contract assessment is superseded as the current frozen knowledge lane by [Kristal Standard 6.0.0 + IK v2](Integration-Kristal-v6). The separate [C0 / v9-v10 coordination](Integration-C0-Kristal-v10) is not a silent rewrite of this historical page.
 
-## Current baseline
+kOA historically integrated against the frozen Kristal v5 contract baseline. Kristal remains the sole normative authority for its schemas, referent semantics and epistemic lifecycle.
+
+## Historical v5 boundary
+
+> Source: `docs/1-Overview/Integration-Kristal-v5.md`. The scope, version and qualification limits of the cited source apply; no tests were rerun for this wiki update.
+
+### kOA profile rule
+
+kOA could apply stricter deployment policies. For example, a production/reference channel could require reference-derived packs before publication or activation. Such a restriction was a kOA/kOA-Linux policy, not a Kristal core rule.
+
+### Historical knowledge-boundary snapshot
+
+At retirement, the v5-era acquisition/projection boundary included Referent Registry `1.0.0`, EncyKlopedia handoff `encyklopedia.corpus-harvest-handoff/1.0.0`, IK `kristal.build.request/1.1.0` / `kristal.artifact.ready/1.1.0`, and UCKK projection `uckk.univers-cite-projection/1.0.0`.
+
+For the active boundary, use IK `2.0.0` Kristal profiles with Kristal Standard `6.0.0`; see the technical [knowledge projection boundary](Knowledge-Projection).
+
+## Historical v5 release-candidate baseline
 
 ```text
 version                  5.0.0-rc.3
