@@ -1,6 +1,6 @@
 # Components — final-system ownership overview
 
-> Refer to [Final Architecture](Final-Architecture) and [the 53-repository portfolio](Final-Portfolio) for the target model; the later table entries also retain earlier owner contracts for implementation compatibility.
+> Read the [55-role target portfolio](Final-Portfolio), [final architecture](Final-Architecture) and [ecosystem guide](Ecosystem-Guide) first. This legacy component map retains earlier owner contracts for scoped implementation compatibility; it is not the complete current inventory.
 
 | Component | Owns | Does not own |
 |---|---|---|

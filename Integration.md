@@ -4,6 +4,8 @@
 
 kOA integrates **owner-controlled** products by explicit contracts and profiles. An ecosystem diagram is not a second implementation or release authority.
 
+For current reading routes, use the [ecosystem guide](Ecosystem-Guide) and [dated documentary landscape](Guide-current-landscape).
+
 ## Historical v6 lane and non-equivalences
 
 > Source: `docs/1-Overview/Integration.md`. The scope, version and qualification limits of the cited source apply; no tests were rerun for this wiki update.

@@ -1,3 +1,5 @@
 ---
 
-**kOA Digital Ecosystem** — the `Final-*`, `Functional-*` and `FC-*` pages mirror the repository's intended final-system design. For implementation and deployment claims consult [Implementation Status](Implementation-Status) and owner-specific evidence. Historical wiki pages are retained for scoped contract reference. No ZIP snapshot proves current GitHub HEAD or production operation.
+**kOA Digital Ecosystem** · [Ecosystem guide](Ecosystem-Guide) · [Target system](Final-System) · [Dated evidence](Guide-current-landscape) · [Page index](Page-Index) · [Canonical C0 repository](https://github.com/Rejean-McCormick/kOA-Digital-Ecosystem)
+
+Generated guide, target, functional-chain, Daat and inventory pages mirror C0 sources. The Wiki is not an independent authority registry. Check each owner's exact release, evidence, rights and contracts: documentary observations and architecture targets do not establish current GitHub HEAD, deployment or production qualification.

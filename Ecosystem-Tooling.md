@@ -2,6 +2,8 @@
 
 > **Navigation only.** This wiki page summarizes two verified GitHub repository identities. The [central source inventory](https://github.com/Rejean-McCormick/kOA-Digital-Ecosystem/blob/main/docs/inventory/companion-tools.v1.json) and [authority map](https://github.com/Rejean-McCormick/kOA-Digital-Ecosystem/blob/main/docs/2-Technical-Reference/10-system/authority-map.md) remain primary references. Repository existence does not prove deployment, owner acceptance, or readiness.
 
+For the broader current tooling landscape (documentation, workflow, diagnostics, audit and release boundaries), see [Evidence, diagnostics and operations](Guide-evidence-and-operations). This older two-repository view is preserved for reference.
+
 ## Toolchain and diagnostic boundaries
 
 > Source: `docs/inventory/ECOSYSTEM_TOOLING.md`. The scope, version and qualification limits of the cited source apply; no tests were rerun for this wiki update.

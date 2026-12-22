@@ -1,6 +1,6 @@
 # kOA Digital Ecosystem — status and qualification (snapshot 2026-10-27)
 
-> **Archive notice:** This page summarizes the October 2026 reconciliation. For the final design use [Final System](Final-System); for the newer time-scoped engineering evidence use [Implementation Status](Implementation-Status).
+> **Archive notice:** This page summarizes the October 2026 reconciliation. For the final design use [Final System](Final-System); for newer time-scoped engineering evidence use [Implementation Status](Implementation-Status) and the [21 December documentary landscape](Guide-current-landscape).
 
 **Scope:** reconciliation of the supplied local `kOA-Digital-Ecosystem` repository snapshot against a local wiki copy. Repository `docs/status/current.md` is the current *documentary maturity map*. This page does **not** verify current remote HEAD, production operations or any owner repository's latest release.
 

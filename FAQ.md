@@ -1,5 +1,9 @@
 # Frequently asked questions
 
+## Where should I begin in the December 2026 edition?
+
+Start with the [ecosystem guide](Ecosystem-Guide), [repository navigator](Guide-portfolio) and [dated documentary landscape](Guide-current-landscape). The target architecture has 55 roles; the declared inventory has 99 code roots. A documented registration, local test, observed version and independently qualified integration are distinct.
+
 ## Is a successful Framework validation enough to certify the ecosystem?
 
 No. The V10 isolated Framework snapshot rerun passed `tools/validate_all.py` on 2026-12-08. It proves the tested Framework source/fixtures, not the 24 integrated chains. Separate owner contracts, exact producer/consumer evidence, runtime qualification and authority decisions remain necessary. The [owner evidence map](Functional-Chains-Owner-Evidence) is a coordination aid, not a release or permission record.
