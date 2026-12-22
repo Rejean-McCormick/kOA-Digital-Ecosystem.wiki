@@ -1,3 +1,7 @@
+<!-- koa-sentient-linguistic-20261221:begin -->
+> **Orientation linguistique (21 décembre 2026, candidate).** Référence transversale des responsabilités et parcours; registre C0 des dépôts, pas propriétaire d’un moteur linguistique. Voir [[SenTient-et-ressources-linguistiques]] pour la cible, les limites et les routes vers les sources propriétaires.
+<!-- koa-sentient-linguistic-20261221:end -->
+
 # Components — final-system ownership overview
 
 > Read the [55-role target portfolio](Final-Portfolio), [final architecture](Final-Architecture) and [ecosystem guide](Ecosystem-Guide) first. This legacy component map retains earlier owner contracts for scoped implementation compatibility; it is not the complete current inventory.

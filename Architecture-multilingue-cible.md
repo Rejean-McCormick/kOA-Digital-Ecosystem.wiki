@@ -1,3 +1,7 @@
+<!-- koa-sentient-linguistic-20261221:begin -->
+> **Orientation linguistique (21 décembre 2026, candidate).** Référence transversale des responsabilités et parcours; registre C0 des dépôts, pas propriétaire d’un moteur linguistique. Voir [[SenTient-et-ressources-linguistiques]] pour la cible, les limites et les routes vers les sources propriétaires.
+<!-- koa-sentient-linguistic-20261221:end -->
+
 # kOA-Digital-Ecosystem — architecture multilingue
 
 > **Reprise documentaire du snapshot du 7 décembre 2026** — source propriétaire : `docs/MULTILINGUE_ARCHITECTURE.md`. Architecture **cible**, non preuve d’implémentation. Le code, les contrats et les résultats datés restent applicables dans leurs périmètres.

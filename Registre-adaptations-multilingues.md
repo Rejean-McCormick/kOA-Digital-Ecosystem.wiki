@@ -1,3 +1,7 @@
+<!-- koa-sentient-linguistic-20261221:begin -->
+> **Orientation linguistique (21 décembre 2026, candidate).** Référence transversale des responsabilités et parcours; registre C0 des dépôts, pas propriétaire d’un moteur linguistique. Voir [[SenTient-et-ressources-linguistiques]] pour la cible, les limites et les routes vers les sources propriétaires.
+<!-- koa-sentient-linguistic-20261221:end -->
+
 # kOA-Digital-Ecosystem — code et intégrations à mettre à jour
 
 > **Registre source repris sans clôture de tâches** — `docs/CODE_A_METTRE_A_JOUR_MULTILINGUE.md`. Ce registre reste distinct de l’[architecture cible](Architecture-multilingue-cible).

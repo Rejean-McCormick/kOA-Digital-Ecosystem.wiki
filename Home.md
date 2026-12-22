@@ -1,3 +1,7 @@
+<!-- koa-sentient-linguistic-20261221:begin -->
+> **Orientation linguistique (21 décembre 2026, candidate).** Référence transversale des responsabilités et parcours; registre C0 des dépôts, pas propriétaire d’un moteur linguistique. Voir [[SenTient-et-ressources-linguistiques]] pour la cible, les limites et les routes vers les sources propriétaires.
+<!-- koa-sentient-linguistic-20261221:end -->
+
 # kOA Digital Ecosystem
 
 **Reader edition — 21 December 2026.** kOA is a federated ecosystem for knowledge, language, civic participation, governed work, education, creative and domain applications. This Wiki is the technical and practical reading interface to C0, the coordination repository. Native repositories retain authority for their code, schemas, data, permissions and releases.
