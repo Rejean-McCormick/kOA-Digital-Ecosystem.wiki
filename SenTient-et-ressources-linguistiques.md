@@ -1,5 +1,9 @@
 # kOA-Digital-Ecosystem — SenTient et les ressources linguistiques
 
+<!-- koa-wiki-source-review-20261223:topic -->
+> **Complément du 23 décembre 2026.** Le point d’entrée lexical est le dépôt diK résolu par C0 : guide de localisation, registre documentaire daté du 23 décembre et proposition de complément inverse V6. Les index R4/R5/R6/R7.1 et V5.24.4 sont des ressources existantes, non des bases à recopier. [État vérifié du snapshot — 23 décembre 2026](Etat-du-snapshot-2026-12-23).
+
+
 **Cible candidate — 21 décembre 2026.** Référence transversale des responsabilités et parcours; registre C0 des dépôts, pas propriétaire d’un moteur linguistique.
 
 ## État actuel

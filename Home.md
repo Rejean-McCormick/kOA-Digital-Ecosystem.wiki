@@ -4,6 +4,12 @@
 
 # kOA Digital Ecosystem
 
+<!-- koa-wiki-source-review-20261223:begin -->
+> **État vérifié du snapshot — 23 décembre 2026.** Le registre du 23 décembre et le patrimoine lexical sont les nouvelles références de navigation, sans modifier les contrats propriétaires.
+>
+> **Version/périmètre : ** Registre C0 et références transversales ; non moteur ni autorité de domaine. Lire [État vérifié du snapshot — 23 décembre 2026](Etat-du-snapshot-2026-12-23) pour les sources, les limites et les preuves datées.
+<!-- koa-wiki-source-review-20261223:end -->
+
 **Reader edition — 21 December 2026.** kOA is a federated ecosystem for knowledge, language, civic participation, governed work, education, creative and domain applications. This Wiki is the technical and practical reading interface to C0, the coordination repository. Native repositories retain authority for their code, schemas, data, permissions and releases.
 
 ## Start with what you want to do
@@ -24,7 +30,7 @@
 
 - [Final system](Final-System), [architecture and ownership](Final-Architecture), [journeys](Final-Journeys) and [26 target interfaces](Final-Boundaries).
 - [24 functional chains](Functional-Chains), [repository role coverage](Functional-05-repository-coverage), [qualification criteria](Functional-06-qualification-and-acceptance) and [interface traceability](Functional-11-boundary-traceability).
-- [55 canonical target roles](Final-Portfolio) and [99 declared code roots](Repository-Inventory), including additional and local-only projects. Registration is not architecture admission.
+- [Portfolio cible historique](Final-Portfolio) et [registre C0 courant](Repository-Inventory) : 100 racines historiques/courantes déclarées, 98 sélectionnables au 23 décembre selon la politique documentaire. La sélection n’est ni admission architecturale ni vérification d’installation.
 - [Daat external interoperability](Daat-README): owner-controlled handoffs and qualification gates, not a declaration of active connections.
 
 ## What is actually evidenced?

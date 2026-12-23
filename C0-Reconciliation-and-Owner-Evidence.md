@@ -1,5 +1,9 @@
 # C0 Reconciliation and Owner Evidence
 
+<!-- koa-wiki-source-review-20261223:topic -->
+> **Complément du 23 décembre 2026.** Les rapports de réconciliation de C0, les publications candidates SemantiK et les profils de lecture ML6 restent des preuves de périmètre daté, jamais une admission ou activation automatique. [État vérifié du snapshot — 23 décembre 2026](Etat-du-snapshot-2026-12-23).
+
+
 **December 7, 2026 snapshot review.** C0 now records 55 repository roles and 26 target interfaces; the 53-snapshot ledger remains historical. The November 23 audit and post-overlay reconciliation are separate evidence, not deployment maturity.
 
 ## Scope and evidence
