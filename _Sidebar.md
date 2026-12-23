@@ -53,3 +53,7 @@
 - [Contract snapshot](Snapshot-Contract-Reference)
 - [FAQ](FAQ)
 - [Complete page index and archives](Page-Index)
+
+<!-- koa-public-audit-links:begin -->
+**Public audit / Audit public** — [Validations / Validation dashboard](https://rejean-mccormick.github.io/kOA-Graph/index.html#validations) · [Dernier audit / Latest audit](https://rejean-mccormick.github.io/kOA-Graph/audits/latest/)
+<!-- koa-public-audit-links:end -->

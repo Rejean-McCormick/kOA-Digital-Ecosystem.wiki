@@ -38,3 +38,7 @@ Read [implementation status](Implementation-Status) for scoped maturity and the 
 Earlier [integration](Integration), [component](Components), [contract](Snapshot-Contract-Reference), [multilingual architecture](Architecture-multilingue-cible), [operations](Operations) and [dated evidence](C0-Reconciliation-and-Owner-Evidence) remain available. Use the [page index](Page-Index) for the entire Wiki.
 
 The canonical sources and generation instructions are in the [C0 repository](https://github.com/Rejean-McCormick/kOA-Digital-Ecosystem). Generated pages are projections, not an independent source of truth.
+
+<!-- koa-public-audit-links:begin -->
+**Public audit / Audit public** — [Validations / Validation dashboard](https://rejean-mccormick.github.io/kOA-Graph/index.html#validations) · [Dernier audit / Latest audit](https://rejean-mccormick.github.io/kOA-Graph/audits/latest/)
+<!-- koa-public-audit-links:end -->
